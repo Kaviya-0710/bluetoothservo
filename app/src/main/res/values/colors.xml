@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_700">#00796B</color>
+    <color name="teal_200">#80CBC4</color>
+    <color name="yellow">#FFC107</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="blue">#2196F3</color>
+    <color name="green">#4CAF50</color>
+    <color name="orange">#FF9800</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="gray">#B0B0B0</color>  <!-- Light gray -->
+    <color name="red">#F44336</color>
+    <color name="gradient_start">#4CAF50</color>  <!-- Green Shade -->
+    <color name="gradient_end">#388E3C</color>
+
+</resources>

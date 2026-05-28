@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Bluetooth Servo App</string>
+    <string name="voice_command_prompt">Speak a Command...</string>
+    <string name="microphone_button_desc">Tap to Start Voice Recognition</string>
+    <string name="enter_valid_command">Please enter a valid command!</string>
+    <string name="sending_command">Sending command: %1$s</string>
+    <string name="connect">Connect</string>
+
+
+
+</resources>

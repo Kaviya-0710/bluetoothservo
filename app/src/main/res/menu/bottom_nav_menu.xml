@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_type"
+        android:icon="@drawable/ic_type"
+        android:title="Text" />
+    <item
+        android:id="@+id/navigation_mic"
+        android:icon="@drawable/ic_mic"
+        android:title="Voice" />
+    <item
+        android:id="@+id/navigation_rotate"
+        android:icon="@drawable/ic_rotate"
+        android:title="Rotate" />
+    <item
+        android:id="@+id/navigation_speed"
+        android:icon="@drawable/ic_speed"
+        android:title="Speed" />
+</menu>
